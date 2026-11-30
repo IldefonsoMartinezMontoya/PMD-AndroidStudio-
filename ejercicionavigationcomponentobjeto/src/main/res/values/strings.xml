@@ -1,3 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">EjercicioNavigationComponentObjeto</string>
+    <string name="titulo_datos_personales">Datos personales</string>
+    <string name="titulo_datos_recibidos">Datos recibidos</string>
+    <string name="titulo_fin">Fin</string>
+    <string name="hint_nombre">Nombre</string>
+    <string name="hint_apellidos">Apellidos</string>
+    <string name="hint_telefono">Teléfono</string>
+    <string name="accion_enviar">Enviar</string>
+    <string name="accion_continuar">Continuar</string>
+    <string name="accion_volver_inicio">Volver al inicio</string>
+    <string name="mensaje_fin">Los datos se han procesado correctamente.</string>
+    <string name="error_campo_obligatorio">Este campo es obligatorio</string>
+    <string name="dato_nombre">Nombre: %1$s</string>
+    <string name="dato_apellidos">Apellidos: %1$s</string>
+    <string name="dato_telefono">Teléfono: %1$s</string>
+    <string name="ejemplo_dato_nombre">Nombre: Miguel</string>
+    <string name="ejemplo_dato_apellidos">Apellidos: Lopez</string>
+    <string name="ejemplo_dato_telefono">Teléfono: 653238144</string>
 </resources>

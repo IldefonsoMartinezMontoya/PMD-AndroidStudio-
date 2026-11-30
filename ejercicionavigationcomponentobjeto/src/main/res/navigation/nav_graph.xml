@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/primerFragment">
+
+    <fragment
+        android:id="@+id/primerFragment"
+        android:name="es.iesoretania.ejercicionavigationcomponentobjeto.fragments.PrimerFragment"
+        android:label="@string/titulo_datos_personales">
+        <action
+            android:id="@+id/action_primerFragment_to_segundoFragment"
+            app:destination="@id/segundoFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/segundoFragment"
+        android:name="es.iesoretania.ejercicionavigationcomponentobjeto.fragments.SegundoFragment"
+        android:label="@string/titulo_datos_recibidos">
+        <argument
+            android:name="persona"
+            app:argType="es.iesoretania.ejercicionavigationcomponentobjeto.Persona" />
+        <action
+            android:id="@+id/action_segundoFragment_to_tercerFragment"
+            app:destination="@id/tercerFragment"
+            app:popUpTo="@id/segundoFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/tercerFragment"
+        android:name="es.iesoretania.ejercicionavigationcomponentobjeto.fragments.TercerFragment"
+        android:label="@string/titulo_fin">
+        <action
+            android:id="@+id/action_tercerFragment_to_primerFragment"
+            app:destination="@id/primerFragment"
+            app:popUpTo="@id/primerFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+</navigation>
